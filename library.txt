@@ -1,0 +1,84 @@
+{
+    "books": [
+        {
+            "id": "B001",
+            "title": "The Alchemist",
+            "author": "Sample Author",
+            "available": 2
+        },
+        {
+            "id": "B002",
+            "title": "Wings of Fire",
+            "author": "Sample Author",
+            "available": 1
+        },
+        {
+            "id": "B003",
+            "title": "Python Basics",
+            "author": "Ravi Kumar",
+            "available": 2
+        },
+        {
+            "id": "B004",
+            "title": "Clean Code",
+            "author": "Sample Author",
+            "available": 1
+        },
+        {
+            "id": "B005",
+            "title": "Atomic Habits",
+            "author": "Sample Author",
+            "available": 2
+        },
+        {
+            "id": "B006",
+            "title": "Data Structures",
+            "author": "Sample Author",
+            "available": 0
+        },
+        {
+            "id": "B007",
+            "title": "HTML and CSS",
+            "author": "Sample Author",
+            "available": 2
+        },
+        {
+            "id": "B008",
+            "title": "Computer Networks",
+            "author": "Sample Author",
+            "available": 1
+        },
+        {
+            "id": "B009",
+            "title": "The Blue Umbrella",
+            "author": "Sample Author",
+            "available": 1
+        },
+        {
+            "id": "B010",
+            "title": "Introduction to Mechanics",
+            "author": "Sample Author",
+            "available": 2
+        },
+        {
+            "id": "B011",
+            "title": "Java Programming",
+            "author": "Sample Author",
+            "available": 1
+        },
+        {
+            "id": "B012",
+            "title": "The Secret Garden",
+            "author": "Sample Author",
+            "available": 2
+        }
+    ],
+    "waiting_list": [
+        {
+            "student": "m sai",
+            "book_id": "B007",
+            "title": "HTML and CSS"
+        }
+    ],
+    "issued": []
+}
